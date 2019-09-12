@@ -1,1 +1,1 @@
-Welcome to the Lontra wiki!
+Essa é a documentação do Lontra, um app inteligente que permite buscar receitas (e também registrá-las) com base em ingredientes específicos, tempo de preparo e dificuldade, assim como, por meio do aprendizado dos gostos do usuário.
