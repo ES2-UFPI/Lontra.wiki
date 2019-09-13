@@ -2,3 +2,5 @@ Essa é a documentação do Lontra, um sistema que exibe receitas com base nos i
 
 ## Tecnologias
 Será utilizado o React-Native, um framework desenvolvido pelo Facebook. Ele é baseado no React e torna possível a criação de aplicativos Android e iOS utilizando apenas javascript. O React-Native difere-se de outros frameworks JavaScript, pois seu código é transformado para a linguagem nativa do sistema operacional.
+
+Será utilizando o Scrapy do Python para monitoramento das receitas (Web Crawler). Como os serviços e sites de receitas da internet não disponibilizam acesso através de API para manipulação dos dados, então, uma das alternativas para coletar as informações disponíveis na web (receitas por exemplo) são os Web crawlers. De maneira resumida, um Web crawler é um programa que colhe conteúdo na web de forma sistematizada através do protocolo padrão da web (http/https). O Scrapy será usado como motor de busca para os sites de receitas. A maioria das linguagens de programação dão suporte a ferramentas que possibilitam a realização de Web Crawler, existem também bibliotecas específicas, como o Scrapy em Python.
