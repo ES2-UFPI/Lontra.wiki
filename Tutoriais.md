@@ -49,6 +49,7 @@ Acesse esse link, https://developer.android.com/studio/#downloads e na opção "
 [IMG]
 
 Na mesma janela de "Variáveis de ambiente" no Windows, clique na variável PATH e então em "Editar". Haverá uma lista de caminhos e você deve adicionar esses dois novos caminhos no fim da lista:
+
 %ANDROID_HOME%\platform-tools
 
 %ANDROID_HOME%\tools
