@@ -1,1 +1,4 @@
 Essa é a documentação do Lontra, um sistema que exibe receitas com base nos ingredientes que o usuário especificou, retornando todas as receitas compatíveis com os ingredientes de entrada. O produto é responsável por criar um perfil de cada usuário, adaptando-se aos seus gostos executando uma busca inteligente de receitas. Um sistema inteligente que permite buscar receitas (e também registrá-las) com base em várias métricas como ingredientes, tempo de preparo, dificuldade entre outros.
+
+## Tecnologias
+Será utilizado o React-Native, um framework desenvolvido pelo Facebook. Ele é baseado no React e torna possível a criação de aplicativos Android e iOS utilizando apenas javascript. O React-Native difere-se de outros frameworks JavaScript, pois seu código é transformado para a linguagem nativa do sistema operacional.
