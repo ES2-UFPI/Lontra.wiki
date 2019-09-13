@@ -9,11 +9,12 @@ Para instalar as libs no windows utilizaremos o gerenciador de pacotes do window
 
 Abra o prompt de comando ou powershell como adminstrador utilizando windowns + x.
 
-![img](https://imgur.com/a/E419ovm)
+![Tutoriais](https://user-images.githubusercontent.com/53804505/64893676-0cad7c00-d64e-11e9-9c0b-e297be1a1e43.png)
 
 ### Caso tenha escolhido prompt de comando:
 $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 ### Caso tenha escolhido powershell
+
 $ Get-ExecutionPolicy
 
 Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.
@@ -21,6 +22,7 @@ Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu
 $ Set-ExecutionPolicy AllSigned
 
 Use este comando para instalar o Chocolatey:
+
 $ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 
 Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal:
@@ -32,6 +34,7 @@ Instalando o Node, Python2 e a JDK8 (Java Development Kit 8).
 $ choco install -y nodejs.install python2 jdk8
 
 Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.
+
 ### Instalando o CLI
 Agora com as dependências instaladas, vamos instalar o CLI (Command Line Interface) do React Native que nos ajudará na criação e teste de novos projetos. Será necessário reiniciar o prompt para que o comando funcione.
 
@@ -44,11 +47,14 @@ Bom, se tudo deu certo, será possivel executar o comando:
 react-native -h
 
 Ele exibe uma lista de comandos possíveis para serem executados com o React Native CLI.
+
 ### Configurando o SDK do Android no Windows
 Crie uma pasta em um local desejado para instalação da SDK. Ex: C:\Users\Android\Sdk. Guarde bem o caminho que você criou, precisaremos dele daqui a pouco!
 
 Acesse esse link, https://developer.android.com/studio/#downloads e na opção "Command line tools only" baixe a versão do SDK compativel com seu sistema operacional. Após a conclusão do download, extraia o conteúdo do download para a pasta criada no passo anterior. Agora no painel de controle do windows acesse: Sistema e segurança -> Configurações do Sistema -> Variáveis de ambiente e clique em Nova variável de ambiente. Indique o nome da variável como ANDROID_HOME, adicione o caminho utilizado acima (Ex: c:\users\Android\Sdk) como segundo parâmetro e clique em OK.
-[IMG]
+
+
+![Tutoriais-1](https://user-images.githubusercontent.com/53804505/64893684-133bf380-d64e-11e9-84f9-a5e38d9a25f8.png)
 
 Na mesma janela de "Variáveis de ambiente" no Windows, clique na variável PATH e então em "Editar". Haverá uma lista de caminhos e você deve adicionar esses dois novos caminhos no fim da lista:
 
