@@ -70,7 +70,7 @@ Use y para aceitar todas as licenças.
 ## Hello, World!;
 ## Persistência.
 
-- Back-end
-* Preparação do ambiente (Python, Django, Django Rest Framework);
-* Hello, World!;
-* Persistência.
+# Back-end
+## Preparação do ambiente (Python, Django, Django Rest Framework);
+## Hello, World!;
+## Persistência.
