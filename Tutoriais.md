@@ -8,7 +8,9 @@ Para configurar o ambiente no windows instalaremos 4 dependências: Node, Python
 Para instalar as libs no windows utilizaremos o gerenciador de pacotes do windows, o chocolatey. Que possibilita instalar dependências e ferramentas no sistema através de linha de comando.
 
 Abra o prompt de comando ou powershell como adminstrador utilizando windowns + x.
-[IMG]
+
+![img](https://imgur.com/a/E419ovm)
+
 ### Caso tenha escolhido prompt de comando:
 $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 ### Caso tenha escolhido powershell
