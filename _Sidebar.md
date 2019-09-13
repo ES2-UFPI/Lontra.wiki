@@ -1,0 +1,2 @@
+# Motivação para o desenvolvimento do sistema
+## O sistema está sendo desenvolvido como critério de avaliação da disciplina de Engenharia de Software 2 com a finalidade de aprender a desenvolver um projeto desde sua idealização passando por vários passos de desenvolvimento. O trabalho exige boas práticas de programação, versionamento de código, trabalho em equipe e tendo como "cliente" avaliador o professor da disciplina.
