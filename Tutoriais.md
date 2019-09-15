@@ -120,7 +120,24 @@ Com o aplicativo baixado no seu aparelho, basta abri-lo, ler o QR Code e o aplic
 
 Para parar a execução volte ao terminal e use o atalho Ctrl + C, ou feche-o.
 
-## Persistência.
+## Persistência
+O React Native provê um sistema de armazenamento assíncrono, não criptografado e chave-valor, o AsyncStorage. Para usá-lo basta fazer a seguinte importação no arquivo que você deseja fazer a persistência de dados:
+
+$ import { AsyncStorage } from 'react-native';
+
+O AsyncStorage possui uma gama de comandos que permite persistir dados e consultar aqueles já gravados. A persistência funciona com a passagem de uma chave e o seu respectivo valor (ambos Strings). Veja alguns exemplos de uso desses métodos.
+
+$ AsyncStorage.setItem('@chave', 'Eu gostaria de salvar isso.');
+
+Salva a mensagem (segundo parâmetro) com a chave '@chave' que pode ser usada para consulta depois.
+
+$ const value = await AsyncStorage.getItem('TAREFAS');
+
+Consulta o valor associado a chave 'TAREFAS'.
+
+$ AsyncStorage.removeItem('lista');
+
+Deleta o item sob a chave 'lista' do armazenamento.
 
 # Back-end
 ## Preparação do ambiente (Python, Django, Django Rest Framework);
@@ -252,3 +269,32 @@ ou
 $ source env/bin/deactivate (Linux e macOS)
 
 ## Persistência.
+O Django traz o SQLite como seu mecanismo de persistência de dados por padrão, portanto nenhuma instalação de Sistema de Gerenciamento de Banco de Dados é necessária, a não ser que você queria usar outro sistema. Além disso, para armazenar e recuperar as informações no banco de dados foi utilizado a API de acesso ao banco de dados automaticamente gerada do Django, os Models.
+
+Cada model é uma classe Python que herda comportamentos da superclasse django.db.models.Model. Eles contêm atributos e comportamentos dos dados sendo armazenados. Cada model, geralmente, representa uma tabela e cada atributo, um campo da banco.
+
+Os models podem ser editados no arquivo models.py. Abaixo está um exemplo de um model que representa um usuário. Seguido do nome de cada campo está o tipo do campo e alguns variáveis de configuração que dizem, por exemplo, se o campo pode ser vazio, nulo e o seu tamanho. A referência completa pode ser encontrada na [documentação do Django](https://docs.djangoproject.com/en/2.2/topics/db/models/).
+
+class Usuario(models.Model):
+    nome = models.CharField(max_length=255, blank=False, null=False)
+    cpf = models.CharField(max_length=255, blank=False, null=False)
+    data_nascimento = models.CharField(max_length=255, blank=False, null=False)
+    cidade_uf_nascimento = models.CharField(max_length=255, blank=False, null=False)
+    email = models.CharField(max_length=255, blank=False, null=False)
+    celular = models.CharField(max_length=255, blank=False, null=False)
+    endereco = models.CharField(max_length=255, blank=False, null=False)
+
+    def __str__(self):
+        return self.nome
+
+Para fazer as modificações no arquivo models serem refletidas no banco de dados é necessário executar o seguinte comando:
+
+$ python manage.py migrate
+
+Para criar um usuário, pode-se usar o comando a seguir:
+
+$ Usuario.objects.create(nome = '', cpf = '', data_nascimento = '', cidade_uf_nascimento = '', email = '', celular = '', endereco = '')
+
+Para consultar todos os usuários cadastrados no banco pode ser usado o seguinte comando:
+
+$ Usuario.objects.all()
