@@ -48,7 +48,7 @@ $ expo --version
 
 ## Ambiente Linux
 ### Configurando Ambiente
-Para configurar o ambiente no Windows instalaremos 2 dependências: Node e o Expo.
+Para configurar o ambiente no Linux instalaremos 2 dependências: Node e o Expo.
 
 ### Instalando o Node.
 
@@ -185,7 +185,7 @@ $ pip install django
 
 ## Ambiente Linux
 ### Configurando Ambiente
-Para configurar o ambiente no Windows instalaremos 2 dependências: Node e o Expo.
+Para configurar o ambiente no Linux instalaremos 2 dependências: Node e o Expo.
 
 ### Instalando o Python.
 
