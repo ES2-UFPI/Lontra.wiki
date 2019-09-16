@@ -5,6 +5,8 @@ Aqui estão listados os principais documentos de especificação do aplicativo L
 # 2. Arquitetura
 ## Arquitetura em Camadas
 
+![diagrama](https://user-images.githubusercontent.com/30009999/64975297-10771380-d885-11e9-95de-42e7d08b91e0.jpeg)
+
 ### Camada de Apresentação
 Interface de usuário que consome as informações disponibilizadas pela API REST e as exibe ao usuário. Nessa camada será desenvolvido uma aplicação mobile usando JavaScript, React Native e Expo.  
 
