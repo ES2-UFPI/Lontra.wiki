@@ -1,9 +1,32 @@
 Aqui estão listados os principais documentos de especificação do aplicativo Lontra:
 
-## 1. [Especificação de Requisitos](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
+# 1. [Especificação de Requisitos](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
 
-## 2. Arquitetura
-### Arquitetura em Camadas
+# 2. Arquitetura
+## Arquitetura em Camadas
 
-### Diagrama de Classes
+### Camada de Apresentação
+Interface de usuário que consome as informações disponibilizadas pela API REST e as exibe ao usuário. Nessa camada será desenvolvido uma aplicação mobile usando JavaScript, React Native e Expo.  
+
+### Camada de Negócios
+Camada que implementa uma API REST que organiza a disponibilização de dados, providos pela Camada de Dados, para a camada de apresentação e implementa as regras de negócio da aplicação para inserção, consulta e remoção de informações. Aqui será usando Python, Django, RoboBrowser, Django Rest Framework.
+
+Nessa camada também será feito o scraping (ou mineração) de dados de sites de receitas. O scraping é uma técnica usada para extrair informações do código HTML de páginas na internet. Para realizar essa extração de dados também será usado Python, bem como as bibliotecas RoboBrowser e BeautifulSoup.
+
+### Camada de Dados
+Nessa camada serão armazenadas as informações dos usuários e as receitas, essas informações serão providas à Camada de Negócios que tratará de provê-los à Camada de Apresentação, assim como armazenar os dados passados pelo usuário, ou extraídos por meio de mineração, em ambos os casos respeitando regras definidas naquela camada. 
+O Banco de Dados usado será o SQLite, que vem por padrão definido como Banco de Dados da Framework Django. Além disso, também será usada a API de acesso ao banco de dados automaticamente gerada do Django, o Models.
+
+## Tecnologias
+* React Native
+* Expo
+
+* Django
+* RoboBrowser
+* BeautifulSoup
+* SQLite
+
+## Diagrama de Classes
 ![Diagrama de classe UML](https://user-images.githubusercontent.com/53804505/64891916-87c06380-d649-11e9-8091-607d2792c479.png)
+
+ 
