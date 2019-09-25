@@ -11,7 +11,7 @@ Aqui estão listados os principais documentos de especificação do aplicativo L
 Interface de usuário que consome as informações disponibilizadas pela API REST e as exibe ao usuário. Nessa camada será desenvolvido uma aplicação mobile usando JavaScript, React Native e Expo.  
 
 ### Camada de Negócios
-Camada que implementa uma API REST que organiza a disponibilização de dados, providos pela Camada de Dados, para a camada de apresentação e implementa as regras de negócio da aplicação para inserção, consulta e remoção de informações. Aqui será usando Python, Django, RoboBrowser, Django Rest Framework.
+Camada que implementa uma API REST que organiza a disponibilização de dados, providos pela Camada de Dados, para a camada de apresentação e implementa as regras de negócio da aplicação para inserção, consulta e remoção de informações. Aqui será usando Python, Django, RoboBrowser, Django Rest Framework. O Django é a framework que vai prover todos os artifícios para o desenvolvimento da aplicação web, a API, incluindo disponibilização de endpoints e regras de negócio. Além disso, o Django Rest Framework é uma camada acima do Django e será responsável por prover os dados (em formato JSON) de acordo com as solicitações dos usuários (usando os métodos HTTP GET, POST, UPDATE e DELETE).
 
 Nessa camada também será feito o scraping (ou mineração) de dados de sites de receitas. O scraping é uma técnica usada para extrair informações do código HTML de páginas na internet. Para realizar essa extração de dados também será usado Python, bem como as bibliotecas RoboBrowser e BeautifulSoup.
 
