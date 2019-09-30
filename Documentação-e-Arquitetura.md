@@ -1,8 +1,9 @@
 Aqui estão listados os principais documentos de especificação do aplicativo Lontra:
+# 1. [Product Backlog](https://docs.google.com/spreadsheets/d/112a_dm20pnjzO6NPKDbnrvD9ys3UBAI_IC-ITAllaPY/edit?usp=sharing)
 
-# 1. [Especificação de Requisitos](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
+# 2. [Especificação de Requisitos](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
 
-# 2. Arquitetura
+# 3. Arquitetura
 ## Arquitetura em Camadas
 
 ![diagrama](https://user-images.githubusercontent.com/30009999/64975297-10771380-d885-11e9-95de-42e7d08b91e0.jpeg)
