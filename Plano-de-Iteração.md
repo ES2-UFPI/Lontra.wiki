@@ -1,0 +1,71 @@
+# 1º Iteração
+
+## Informações do sprint
+<table>
+<tbody>
+<tr>
+<td>Data de Início</td>
+<td>02/10/2019</td>
+</tr>
+<tr>
+<td>Data de Término</td>
+<td>16/10/2019</td>
+</tr>
+<tr>
+<td>Total de Pontos</td>
+<td>21 pontos</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>15 dias</td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do sprint
+<table>
+<thead>
+<tr>
+<th>Caso de Uso</th>
+<th>Pontos</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Criar componente para realizar a Consulta de Receitas</td>
+<td>3</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Consulta inteligente de receitas com base nos gostos do usuário</td>
+<td>13</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Consulta inteligente de receitas com base nos ingredientes</td>
+<td>13</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Criar componente para a exibição de Receitas</td>
+<td>5</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Adicionar a avaliação de Receitas no componente de exibição</td>
+<td>8</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Adaptação do sistema ao perfil de usuário</td>
+<td>13</td>
+<td>@</td>
+</tr>
+<tr>
+<td>Recomendações inteligentes com base no perfil do usuário</td>
+<td>13</td>
+<td>@</td>
+</tr>
+</tbody>
+</table>
