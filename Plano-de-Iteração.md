@@ -33,39 +33,49 @@
 </thead>
 <tbody>
 <tr>
+<td>Criar template inicial do projeto</td>
+<td>1</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+</tr>
+<tr>
 <td>Criar componente para realizar a Consulta de Receitas</td>
 <td>3</td>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
-<td>Consulta inteligente de receitas com base nos gostos do usuário</td>
-<td>13</td>
-<td><a href="https://github.com/hector2506">@hector2506</a></td>
-</tr>
-<tr>
-<td>Consulta inteligente de receitas com base nos ingredientes</td>
-<td>13</td>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
-</tr>
-<tr>
-<td>Criar componente para a exibição de Receitas</td>
+<td>Criar o modelo ER (entidade relacionamento) da aplicação</td>
 <td>5</td>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
-<td>Adicionar a avaliação de Receitas no componente de exibição</td>
-<td>8</td>
-<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td>Mineração dos dados das receitas</td>
+<td>5</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
-<td>Adaptação do sistema ao perfil de usuário</td>
-<td>13</td>
+<td>Adicionar dados minerados ao banco de dados</td>
+<td>3</td>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
-<td>Recomendações inteligentes com base no perfil do usuário</td>
-<td>13</td>
-<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td>Criar endpoints para consumir e consultar as receitas</td>
+<td>3</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+</tr>
+<tr>
+<td>Pesquisar métricas de consulta e criar documentação</td>
+<td>3</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+</tr>
+<tr>
+<td>Consulta inteligente de receitas com base nos ingredientes</td>
+<td>5</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+</tr>
+<tr>
+<td>Criar componente para a exibição de Receitas</td>
+<td>3</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 </tbody>
 </table>
