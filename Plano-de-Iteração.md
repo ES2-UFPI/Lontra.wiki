@@ -35,37 +35,37 @@
 <tr>
 <td>Criar componente para realizar a Consulta de Receitas</td>
 <td>3</td>
-<td>[@ianAraujj](https://github.com/ianAraujj)</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Consulta inteligente de receitas com base nos gostos do usuário</td>
 <td>13</td>
-<td>[@hector2506](https://github.com/hector2506)</td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Consulta inteligente de receitas com base nos ingredientes</td>
 <td>13</td>
-<td>[@CunhaDaniel](https://github.com/CunhaDaniel)</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Criar componente para a exibição de Receitas</td>
 <td>5</td>
-<td>[@CunhaDaniel](https://github.com/CunhaDaniel)</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Adicionar a avaliação de Receitas no componente de exibição</td>
 <td>8</td>
-<td>@[hector2506](https://github.com/hector2506)</td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Adaptação do sistema ao perfil de usuário</td>
 <td>13</td>
-<td>[@ianAraujj](https://github.com/ianAraujj)</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Recomendações inteligentes com base no perfil do usuário</td>
 <td>13</td>
-<td>[@igbcampos](https://github.com/igbcampos)</td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 </tbody>
 </table>
