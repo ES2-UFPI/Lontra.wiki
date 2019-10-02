@@ -13,7 +13,7 @@
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td>21 pontos</td>
+<td>29 pontos</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -40,42 +40,42 @@
 <tr>
 <td>Criar componente para realizar a Consulta de Receitas</td>
 <td>3</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Criar o modelo ER (entidade relacionamento) da aplicação</td>
-<td>5</td>
+<td>3</td>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Mineração dos dados das receitas</td>
 <td>5</td>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Adicionar dados minerados ao banco de dados</td>
 <td>3</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Criar endpoints para consumir e consultar as receitas</td>
 <td>3</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Pesquisar métricas de consulta e criar documentação</td>
 <td>3</td>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Consulta inteligente de receitas com base nos ingredientes</td>
 <td>5</td>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Criar componente para a exibição de Receitas</td>
 <td>3</td>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 </tbody>
 </table>
