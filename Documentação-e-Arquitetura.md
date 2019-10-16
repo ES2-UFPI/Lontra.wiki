@@ -33,7 +33,7 @@ O Banco de Dados usado será o SQLite, que vem por padrão definido como Banco d
 ![Diagrama de classe UML](https://user-images.githubusercontent.com/53804505/64891916-87c06380-d649-11e9-8091-607d2792c479.png)
 
 # 4. Métricas de Consulta 
-Abaixo estão descritas as métricas de Consulta utilizadas pela API que irá consultar os arquivos do banco de dados do aplicativo Lontra, as funções de consultas são implementadas com a framework Django, utilizando Querysets para filtrar e ordenar os dados extraídos do banco de dados. As três funções a seguir serão utilizadas como base para desenvolver a pesquisa inteligente com base em ingredientes.
+Abaixo estão descritas as métricas de consulta utilizadas pela API que irá consultar os arquivos do banco de dados do aplicativo Lontra. As funções de consultas são implementadas com a framework Django, utilizando Querysets para filtrar e ordenar os dados extraídos do banco de dados. As três funções a seguir serão utilizadas como base para desenvolver a pesquisa inteligente com base em ingredientes:
 
 * Receitas.objects.all();
 Essa métrica vai ser utilizada para retornar todas as receitas cadastradas no banco de dados.
