@@ -79,3 +79,31 @@
 </tr>
 </tbody>
 </table>
+
+## Avaliação do time
+<table>
+<thead>
+<tr>
+<th>Integrante</th>
+<th>Pontos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
