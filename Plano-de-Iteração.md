@@ -90,7 +90,7 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/ianAraujj">@hector2506</a></td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 <td>1</td>
 </tr>
 <tr>
