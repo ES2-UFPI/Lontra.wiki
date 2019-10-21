@@ -70,7 +70,7 @@
 <tr>
 <td>Consulta inteligente de receitas com base nos ingredientes</td>
 <td>5</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Criar componente para a exibição de Receitas</td>
