@@ -40,7 +40,7 @@
 <tr>
 <td>Criar componente para realizar a Consulta de Receitas</td>
 <td>3</td>
-<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td><a href="https://github.com/hector2506">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Criar o modelo ER (entidade relacionamento) da aplicação</td>
@@ -90,7 +90,7 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/ianAraujj">@hector2506</a></td>
 <td>1</td>
 </tr>
 <tr>
