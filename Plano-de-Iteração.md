@@ -19,6 +19,10 @@
 <td>Duração</td>
 <td>15 dias</td>
 </tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+</tr>
 </tbody>
 </table>
 
@@ -155,6 +159,10 @@
 <tr>
 <td>Duração</td>
 <td>15 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 </tbody>
 </table>
