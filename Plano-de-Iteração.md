@@ -170,9 +170,39 @@
 </thead>
 <tbody>
 <tr>
-<td>Criar template inicial do projeto</td>
-<td>1</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td>Criar endpoints para salvar as informações do perfil do usuário</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Salvar dados de pesquisa do usuário (tipos de receitas, ingredientes, dificuldade e tempo de preparo)</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar mecanismo de indução dos gostos do usuário com baso nos dados salvos</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar consulta inteligente com base no perfil do usuário</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar componente para que o usuário possa avaliar uma receita</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar mecanismo de sugestão de receitas com base em seus gostos</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar notificações push</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
 </tr>
 </tbody>
 </table>
