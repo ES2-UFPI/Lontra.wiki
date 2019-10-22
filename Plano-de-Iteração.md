@@ -90,7 +90,11 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 <td>1</td>
 </tr>
 <tr>
@@ -98,11 +102,7 @@
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
-<td>1</td>
-</tr>
-<tr>
-<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 <td>1</td>
 </tr>
 </tbody>
@@ -134,3 +134,87 @@
 * Ter mais cuidado ao avaliar e fazer merge das branchs;
 * Fazer um treinamento mais profundo sobre as tecnologias usadas no projeto;
 * Continuar minerando as receitas;
+
+# 2º Iteração
+
+## Informações do sprint
+<table>
+<tbody>
+<tr>
+<td>Data de Início</td>
+<td>23/10/2019</td>
+</tr>
+<tr>
+<td>Data de Término</td>
+<td>03/11/2019</td>
+</tr>
+<tr>
+<td>Total de Pontos</td>
+<td> pontos</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>15 dias</td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do sprint
+<table>
+<thead>
+<tr>
+<th>Caso de Uso</th>
+<th>Pontos</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Criar template inicial do projeto</td>
+<td>1</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+</tr>
+</tbody>
+</table>
+
+## Avaliação do time
+<table>
+<thead>
+<tr>
+<th>Integrante</th>
+<th>Pontos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+## Sprint Review
+### O que foi planejado?
+* To do.
+
+### O que foi implementado?
+* To do.
+
+## Sprint Retrospective
+### Problemas
+* To do.
+
+### Ações
+* To do.
