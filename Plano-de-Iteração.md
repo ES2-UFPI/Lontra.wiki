@@ -107,3 +107,30 @@
 </tr>
 </tbody>
 </table>
+
+## Sprint Review
+### O que foi planejado?
+* Criar template inicial do projeto
+* Criar componente para realizar a Consulta de Receitas
+* Criar o modelo ER (entidade relacionamento) da aplicação
+* Mineração dos dados das receitas
+* Adicionar dados minerados ao banco de dados
+* Criar endpoints para consumir e consultar as receitas
+* Pesquisar métricas de consulta e criar documentação
+* Consulta inteligente de receitas com base nos ingredientes
+* Criar componente para a exibição de Receitas
+
+### O que faltou ser implementado?
+* Terminar a mineração de receitas;
+* Implementar os parâmetros de consulta inteligente.
+
+## Sprint Retrospective
+### Problemas
+* Merge de branchs de desenvolvimento na branch master;
+* Inexperiência em algumas das tecnologias envolvidas no projeto;
+* Bloqueio de robôs no site em que é feita a mineração das receitas;
+
+### Ações
+* Ter mais cuidado ao avaliar e fazer merge das branchs;
+* Fazer um treinamento mais profundo sobre as tecnologias usadas no projeto;
+* Continuar minerando as receitas;
