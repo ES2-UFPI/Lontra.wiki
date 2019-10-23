@@ -178,6 +178,16 @@
 </thead>
 <tbody>
 <tr>
+<td>Terminar a mineração de receitas</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
+<td>Implementar os parâmetros de consulta inteligente</td>
+<td>0</td>
+<td><a href="https://github.com/toDo">@toDo</a></td>
+</tr>
+<tr>
 <td>Criar endpoints para salvar as informações do perfil do usuário</td>
 <td>0</td>
 <td><a href="https://github.com/toDo">@toDo</a></td>
