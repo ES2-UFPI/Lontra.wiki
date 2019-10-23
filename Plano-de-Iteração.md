@@ -154,7 +154,7 @@
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td> pontos</td>
+<td>28 pontos</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -179,48 +179,43 @@
 <tbody>
 <tr>
 <td>Terminar a mineração de receitas</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>3</td>
+<td><a href="https://github.com/toDo">@igbcampos</a></td>
+</tr>
+<tr>
+<td>Adicionar receitas no banco de dados</td>
+<td>1</td>
+<td><a href="https://github.com/toDo">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Implementar os parâmetros de consulta inteligente</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>5</td>
+<td><a href="https://github.com/toDo">@hector2506</a></td>
 </tr>
 <tr>
 <td>Criar endpoints para salvar as informações do perfil do usuário</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>5</td>
+<td><a href="https://github.com/toDo">@CunhaDaniel</a></td>
 </tr>
 <tr>
-<td>Salvar dados de pesquisa do usuário (tipos de receitas, ingredientes, dificuldade e tempo de preparo)</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>Salvar dados de pesquisa do usuário no banco de dados</td>
+<td>3</td>
+<td><a href="https://github.com/toDo">@igbcampos</a></td>
 </tr>
 <tr>
-<td>Implementar mecanismo de indução dos gostos do usuário com baso nos dados salvos</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos</td>
+<td>5</td>
+<td><a href="https://github.com/toDo">@CunhaDaniel</a></td>
 </tr>
 <tr>
-<td>Implementar consulta inteligente com base no perfil do usuário</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>Criar Componente para exibir as receitas recomendadas com base nos gostos do usuário</td>
+<td>3</td>
+<td><a href="https://github.com/toDo">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Implementar componente para que o usuário possa avaliar uma receita</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
-</tr>
-<tr>
-<td>Implementar mecanismo de sugestão de receitas com base em seus gostos</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
-</tr>
-<tr>
-<td>Implementar notificações push</td>
-<td>0</td>
-<td><a href="https://github.com/toDo">@toDo</a></td>
+<td>3</td>
+<td><a href="https://github.com/toDo">@ianAraujj</a></td>
 </tr>
 </tbody>
 </table>
