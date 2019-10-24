@@ -180,42 +180,42 @@
 <tr>
 <td>Terminar a mineração de receitas</td>
 <td>3</td>
-<td><a href="https://github.com/toDo">@igbcampos</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Adicionar receitas no banco de dados</td>
 <td>1</td>
-<td><a href="https://github.com/toDo">@igbcampos</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Implementar os parâmetros de consulta inteligente</td>
 <td>5</td>
-<td><a href="https://github.com/toDo">@hector2506</a></td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
 <td>Criar endpoints para salvar as informações do perfil do usuário</td>
 <td>5</td>
-<td><a href="https://github.com/toDo">@CunhaDaniel</a></td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Salvar dados de pesquisa do usuário no banco de dados</td>
 <td>3</td>
-<td><a href="https://github.com/toDo">@igbcampos</a></td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
 <tr>
 <td>Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos</td>
 <td>5</td>
-<td><a href="https://github.com/toDo">@CunhaDaniel</a></td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
 <td>Criar Componente para exibir as receitas recomendadas com base nos gostos do usuário</td>
 <td>3</td>
-<td><a href="https://github.com/toDo">@ianAraujj</a></td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
 <td>Implementar componente para que o usuário possa avaliar uma receita</td>
 <td>3</td>
-<td><a href="https://github.com/toDo">@ianAraujj</a></td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 </tbody>
 </table>
@@ -231,19 +231,19 @@
 <tbody>
 <tr>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
-<td></td>
+<td>10</td>
 </tr>
 <tr>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-<td></td>
+<td>7</td>
 </tr>
 <tr>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
-<td></td>
+<td>5</td>
 </tr>
 <tr>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
-<td></td>
+<td>6</td>
 </tr>
 </tbody>
 </table>
