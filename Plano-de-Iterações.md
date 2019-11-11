@@ -250,7 +250,15 @@
 
 ## Sprint Review
 ### O que foi planejado?
-* To do.
+* Terminar a mineração de receitas
+* Adicionar receitas no banco de dados
+* Implementar os parâmetros de consulta inteligente
+* Criar endpoints para salvar as informações do perfil do usuário
+* Salvar dados de pesquisa do usuário no banco de dados
+* Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos
+* Criar Componente para exibir as receitas recomendadas com base nos gostos do usuário
+* Implementar componente para que o usuário possa avaliar uma receita
+* Adicionar Integração contínua Travis CI
 
 ### O que foi implementado?
 * To do.
