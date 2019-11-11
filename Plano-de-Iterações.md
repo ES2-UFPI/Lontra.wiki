@@ -113,6 +113,10 @@
 </table>
 
 ## Sprint Review
+
+### Link para a apresentação sobre Sprint Review:
+https://docs.google.com/presentation/d/1cKYKzVWqJnmE3uN8CtNvmtLCksVLCXVssvAN2_g_zmk/edit#slide=id.g64089fd86a_0_0
+
 ### O que foi planejado?
 * Criar template inicial do projeto
 * Criar componente para realizar a Consulta de Receitas
@@ -249,6 +253,9 @@
 </table>
 
 ## Sprint Review
+### Link para a apresentação sobre Sprint Review:
+https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66ZFU/edit#slide=id.g6af65fbebf_0_0
+
 ### O que foi planejado?
 * Terminar a mineração de receitas
 * Adicionar receitas no banco de dados
