@@ -239,7 +239,7 @@
 </tr>
 <tr>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
-<td>-</td>
+<td>0.5</td>
 </tr>
 <tr>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
