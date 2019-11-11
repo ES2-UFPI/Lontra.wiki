@@ -268,11 +268,19 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 * Adicionar Integração contínua Travis CI
 
 ### O que foi implementado?
-* To do.
+* Foi implementada a consulta inteligente com base no ingredientes. O usuário pode pesquisar as receitas com base nos ingredientes como entrada;
+* Foi criada uma tela para exibir as receitas recomendadas aos usuários;
+* Foi criada uma tela para que o usuário possa ver como uma receita foi avaliada pelos outros usuários;
+* Foi criada uma tela para o usuário avaliar uma receita, se ele gostou ou não dela;
+* Foi adicionado a Integração contínua Travis CI ao projeto
 
 ## Sprint Retrospective
 ### Problemas
-* To do.
+* Inexperiência de alguns na tecnologia Django REST Framework;
+* Dificuldade na mineração das receitas. O site 'tudogostoso.com', em que está sendo feita a mineração das receitas, bloqueia após um limite de requisições;
+* Dificuldade na definição da melhor maneira de induzir o gosto do usuário com base nos dados salvos. Essa indução é essencial para montar a tela de "Receitas Recomendadas" dentro do aplicativo;
 
 ### Ações
-* To do.
+* Incluir no desenvolvimento os padrões de projeto;
+* Adicionar mais funcionalidade para o usuário do produto, desenvolvimento incremental;
+* Persistir na mineração das receitas para ter um número razoável de receitas cadastradas;
