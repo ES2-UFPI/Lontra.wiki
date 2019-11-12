@@ -1,3 +1,21 @@
+# Sumário
+**Front-end**
+* Preparação do ambiente
+1. [Ambiente Windows](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-windows)
+2. [Ambiente Linux](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-linux)
+3. [Ambiente macOS](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-macos)
+* [Hello, World!](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#hello-world)
+* [Persistência](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#persist%C3%AAncia)
+* [Testes](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#testes)
+
+**Back-end**
+* Preparação do ambiente
+1. [Ambiente Windows](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-windows-1)
+2. [Ambiente Linux](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-linux-1)
+3. [Ambiente macOS](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#ambiente-macos-1)
+* [Hello, World!](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#hello-world-1)
+* [Persistência](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#persist%C3%AAncia-1)
+
 # Front-end
 
 ## Preparação do ambiente
@@ -193,6 +211,69 @@ AsyncStorage.removeItem('lista');
 ```
 
 Deleta o item sob a chave 'lista' do armazenamento.
+
+## Testes
+
+### Preparação do ambiente
+Para criação de teste unitários, testes de integração será usada a biblioteca Jest, que fornece extensivo suporte ao teste de aplicações React e React Native. Por padrão a biblioteca já vem instalada e configurada em aplicações geradas usando o comando react-native init, da react-native-cli. No entanto, para aplicações geradas e gerenciadas pelo Expo será preciso fazer alguns ajustes antes de começar com os teste realmente. O primeiro passo é instalar o Jest.
+
+```bash
+$ npm i jest-expo --save-dev
+``` 
+
+Em seguida será necessário adicionar as seguintes configurações ao arquivo **package.json**:
+
+```JS
+"scripts": {
+  ...
+  "test": "jest"
+},
+"jest": {
+  "preset": "jest-expo"
+}
+```
+
+Também será preciso instalar a seguinte biblioteca:
+
+```bash
+npm i react-test-renderer --save-dev
+``` 
+
+Por último, é necessário adicionar as seguintes configurações ao arquivo **package.json**:
+
+```JS
+"jest": {
+  "preset": "jest-expo",
+  "transformIgnorePatterns": [
+    "node_modules/(?!(jest-)?react-native|react-clone-referenced-element|@react-native-community|expo(nent)?|@expo(nent)?/.*|react-navigation|@react-navigation/.*|@unimodules/.*|sentry-expo|native-base)"
+  ]
+}
+```
+
+### Criando testes
+Agora que tudo está instalado e configurado, já é possível criar arquivos de teste. Começaremos criando testes unitários simples para o componente App, faremos isso criando um arquivo chamado App.test.js no mesmo diretório que App. Esse padrão pode ser seguido para todos os outros componentes a serem testados, NomeDoComponente.test.js, já que o Jest identificará todos esses arquivos de teste.
+
+```JS
+import React from 'react';
+import renderer from 'react-test-renderer';
+import App from './App';
+
+it('App renders without crashing', () => {
+const rendered = renderer.create(<App />).toJSON();
+expect(rendered).toBeTruthy();
+});
+
+it('App test against snapshot', () => {
+const tree = renderer.create(<App />).toJSON();
+expect(tree).toMatchSnapshot();
+});
+```
+
+O teste acima tenta renderizar o componente App, e se conseguir, sem quebrar, o teste passa sem erros. Para executar os testes criados, usa-se o comando abaixo:
+
+```bash
+npm test
+``` 
 
 # Back-end
 ## Preparação do ambiente (Python, Django, Django Rest Framework);
