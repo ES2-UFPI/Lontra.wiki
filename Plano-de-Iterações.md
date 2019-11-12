@@ -342,20 +342,6 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <td>-</td>
 <td><a href=""></a>-</td>
 </tr>
-<tr>
-<td>Adicionar componente fator de precisão à busca</td>
-<td>-</td>
-<td><a href=""></a>-</td>
-</tr>
-<tr>
-<td>Adicionar componente para busca de receitas mais rápidas à busca</td>
-<td>-</td>
-<td><a href=""></a>-</td>
-</tr>
-<td>Adicionar componente para busca de receitas mais bem avaliadas à busca</td>
-<td>-</td>
-<td><a href=""></a>-</td>
-</tr>
 <td>Salvar dados de pesquisa do usuário no banco de dados</td>
 <td>-</td>
 <td><a href=""></a>-</td>
