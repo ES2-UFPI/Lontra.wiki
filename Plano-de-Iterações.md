@@ -235,7 +235,7 @@ https://docs.google.com/presentation/d/1cKYKzVWqJnmE3uN8CtNvmtLCksVLCXVssvAN2_g_
 <tbody>
 <tr>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
-<td>-</td>
+<td>0.5</td>
 </tr>
 <tr>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
@@ -284,3 +284,95 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 * Incluir no desenvolvimento os padrões de projeto;
 * Adicionar mais funcionalidade para o usuário do produto, desenvolvimento incremental;
 * Persistir na mineração das receitas para ter um número razoável de receitas cadastradas;
+
+# 3ª Iteração
+
+## Informações do sprint
+<table>
+<tbody>
+<tr>
+<td>Data de Início</td>
+<td>20/11/2019</td>
+</tr>
+<tr>
+<td>Data de Término</td>
+<td>04/12/2019</td>
+</tr>
+<tr>
+<td>Total de Pontos</td>
+<td>- pontos</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>14 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do sprint
+<table>
+<thead>
+<tr>
+<th>Caso de Uso</th>
+<th>Pontos</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finalizar a mineração das receitas </td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<td>Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<tr>
+<td>Implementar sistema login do usuário(backend)</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<tr>
+<td>Criar componente tela de login do usuário(frontend)</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<td>Salvar dados de pesquisa do usuário no banco de dados</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+
+</tbody>
+</table>
+
+## Avaliação do time
+<table>
+<thead>
+<tr>
+<th>Integrante</th>
+<th>Pontos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td>-</td>
+</tr>
+<tr>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td>-</td>
+</tr>
+<tr>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td>-</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
