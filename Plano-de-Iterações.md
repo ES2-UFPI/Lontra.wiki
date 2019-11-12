@@ -239,7 +239,7 @@ https://docs.google.com/presentation/d/1cKYKzVWqJnmE3uN8CtNvmtLCksVLCXVssvAN2_g_
 </tr>
 <tr>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-<td>-</td>
+<td>1.1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
@@ -247,7 +247,7 @@ https://docs.google.com/presentation/d/1cKYKzVWqJnmE3uN8CtNvmtLCksVLCXVssvAN2_g_
 </tr>
 <tr>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
-<td>1</td>
+<td>1.1</td>
 </tr>
 </tbody>
 </table>
