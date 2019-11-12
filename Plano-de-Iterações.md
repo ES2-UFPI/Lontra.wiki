@@ -342,6 +342,21 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <td>-</td>
 <td><a href=""></a>-</td>
 </tr>
+<tr>
+<td>Adicionar à busca componente para definir a precisão da pesquisa</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<tr>
+<td>Adicionar à busca componente para filtrar as receitas mais bem avaliadas</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
+<tr>
+<td>Adicionar à busca componente para filtrar as receitas mais rápidas</td>
+<td>-</td>
+<td><a href=""></a>-</td>
+</tr>
 <td>Salvar dados de pesquisa do usuário no banco de dados</td>
 <td>-</td>
 <td><a href=""></a>-</td>
