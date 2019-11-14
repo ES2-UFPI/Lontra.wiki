@@ -326,65 +326,65 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <tr>
 <td>Finalizar a mineração das receitas </td>
 <td>-</td>
-<td><a href=""></a>@igbcampos</td>
+<td><a href="https://github.com/igbcampos"></a>@igbcampos</td>
 </tr>
 <tr>
 <td>Adicionar dados minerados no banco de Dados </td>
 <td>-</td>
-<td><a href=""></a>@igbcampos</td>
+<td><a href="https://github.com/igbcampos"></a>@igbcampos</td>
 </tr>
 <tr>
 <td>Adicionar à busca de receitas o fator de precisão da pesquisa</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Otimizar os parâmetros de pesquisa das receitas</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Adicionar à busca componente para filtrar as receitas mais bem avaliadas</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Adicionar à busca componente para filtrar as receitas que possuem o menor tempo de preparo</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Adicionar à busca componente para filtrar as receitas por categoria</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Adicionar componente para o usuário realizar comentários a respeito da receita</td>
 <td>-</td>
-<td><a href=""></a>@ianAraujj</td>
+<td><a href="https://github.com/ianAraujj"></a>@ianAraujj</td>
 </tr>
 <tr>
 <td>Salvar o histórico de navegação do usuário</td>
 <td>-</td>
-<td><a href=""></a>@hector2506</td>
+<td><a href="https://github.com/hector2506"></a>@hector2506</td>
 </tr>
 <tr>
 <td>Salvar as avaliações dos usuários a respeito da receita: nota da receita e comentário da receita</td>
 <td>-</td>
-<td><a href=""></a>@CunhaDaniel</td>
+<td><a href="https://github.com/CunhaDaniel"></a>@CunhaDaniel</td>
 </tr>
 <td>Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos</td>
 <td>-</td>
-<td><a href=""></a>@CunhaDaniel</td>
+<td><a href="https://github.com/CunhaDaniel"></a>@CunhaDaniel</td>
 </tr>
 <tr>
 <td>Adicionar Testes ao Projeto</td>
 <td>-</td>
-<td><a href=""></a>@igbcampos</td>
+<td><a href="https://github.com/igbcampos"></a>@igbcampos</td>
 </tr>
 <td>Documentar os padrões de projeto na Wiki</td>
 <td>-</td>
-<td><a href=""></a>@hector2506</td>
+<td><a href="https://github.com/hector2506"></a>@hector2506</td>
 </tbody>
 </table>
 
