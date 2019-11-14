@@ -1,4 +1,12 @@
 Aqui estão listados os principais documentos de especificação do aplicativo Lontra:
+
+# Sumário
+1. [Product Backlog](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#1-product-backlog)
+2. [Especificação de Requisitos](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#2-especifica%C3%A7%C3%A3o-de-requisitos)
+3. [Arquitetura](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#3-arquitetura)
+4. [Métricas de Consulta Iteração](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#4-m%C3%A9tricas-de-consulta)
+5. [Padrões de Projeto](https://github.com/ES2-UFPI/Lontra/wiki/Plano-de-Itera%C3%A7%C3%B5es#3%C2%AA-itera%C3%A7%C3%A3o)
+
 # 1. [Product Backlog](https://docs.google.com/spreadsheets/d/112a_dm20pnjzO6NPKDbnrvD9ys3UBAI_IC-ITAllaPY/edit?usp=sharing)
 
 # 2. [Especificação de Requisitos](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
@@ -44,4 +52,13 @@ Essa métrica vai ser utilizada para filtrar as receitas pelo campo especificado
 * Receitas.objects.get(campo = “____”);
 Essa métrica vai ser utilizada para retornar uma receita específica que será buscada com base num campo do objeto Receita fornecido pelo programa.
 
+# 5. Padrões de Projeto
+A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento do Lontra:
 
+* 
+
+* 
+
+* 
+
+* 
