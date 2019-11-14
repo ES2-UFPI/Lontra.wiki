@@ -5,7 +5,7 @@ Aqui estão listados os principais documentos de especificação do aplicativo L
 2. [Especificação de Requisitos](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#2-especifica%C3%A7%C3%A3o-de-requisitos)
 3. [Arquitetura](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#3-arquitetura)
 4. [Métricas de Consulta Iteração](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#4-m%C3%A9tricas-de-consulta)
-5. [Padrões de Projeto](https://github.com/ES2-UFPI/Lontra/wiki/Plano-de-Itera%C3%A7%C3%B5es#3%C2%AA-itera%C3%A7%C3%A3o)
+5. [Padrões de Projeto](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#5-padr%C3%B5es-de-projeto)
 
 # 1. [Product Backlog](https://docs.google.com/spreadsheets/d/112a_dm20pnjzO6NPKDbnrvD9ys3UBAI_IC-ITAllaPY/edit?usp=sharing)
 
