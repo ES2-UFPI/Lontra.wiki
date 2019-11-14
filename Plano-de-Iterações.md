@@ -382,7 +382,8 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <td>-</td>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
-<td>Adicionar Padrões de Projeto</td>
+<tr>
+<td>Adicionar os Padrões de Projeto</td>
 <td>-</td>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
 </tr>
