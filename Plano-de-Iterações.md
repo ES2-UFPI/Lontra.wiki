@@ -359,22 +359,17 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
 </tr>
 <tr>
-<td>Adicionar componente para o usuário realizar comentários a respeito da receita</td>
-<td>1</td>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
-</tr>
-<tr>
 <td>Salvar o histórico de navegação do usuário</td>
 <td>3</td>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tr>
 <tr>
-<td>Salvar as avaliações dos usuários a respeito da receita: nota da receita e comentário da receita</td>
+<td>Salvar as avaliações dos usuários a respeito da receita: nota da receita</td>
 <td>3</td>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <td>Implementar mecanismo de indução dos gostos do usuário com base nos dados salvos</td>
-<td>3</td>
+<td>5</td>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
 <tr>
