@@ -305,7 +305,7 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td>31 pontos</td>
+<td>32 pontos</td>
 </tr>
 <tr>
 <td>Duração</td>
