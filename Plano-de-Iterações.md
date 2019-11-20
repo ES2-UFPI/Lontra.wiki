@@ -305,7 +305,7 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td>32 pontos</td>
+<td>27 pontos</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -372,19 +372,6 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 <td>5</td>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
 </tr>
-<tr>
-<td>Adicionar Testes ao Projeto</td>
-<td>1</td>
-<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-</tr>
-<tr>
-<td>Adicionar os Padrões de Projeto</td>
-<td>3</td>
-<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-</tr>
-<td>Documentar os padrões de projeto na Wiki</td>
-<td>1</td>
-<td><a href="https://github.com/hector2506">@hector2506</a></td>
 </tbody>
 </table>
 
@@ -403,11 +390,11 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tr>
 <tr>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-<td>10</td>
+<td>6</td>
 </tr>
 <tr>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
-<td>4</td>
+<td>3</td>
 </tr>
 <tr>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
