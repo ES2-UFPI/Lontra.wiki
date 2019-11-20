@@ -398,20 +398,20 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a>8</td>
-<td>-</td>
+<td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
+<td>8</td>
 </tr>
 <tr>
-<td><a href="https://github.com/igbcampos">@igbcampos</a>10</td>
-<td>-</td>
+<td><a href="https://github.com/igbcampos">@igbcampos</a></td>
+<td>10</td>
 </tr>
 <tr>
-<td><a href="https://github.com/hector2506">@hector2506</a>4</td>
-<td>-</td>
+<td><a href="https://github.com/hector2506">@hector2506</a></td>
+<td>4</td>
 </tr>
 <tr>
-<td><a href="https://github.com/ianAraujj">@ianAraujj</a>10</td>
-<td>-</td>
+<td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
+<td>10</td>
 </tr>
 </tbody>
 </table>
