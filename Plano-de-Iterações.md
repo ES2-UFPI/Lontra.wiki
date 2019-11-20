@@ -388,7 +388,7 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tbody>
 </table>
 
-## Avaliação do time
+## Pontos por Integrante
 <table>
 <thead>
 <tr>
