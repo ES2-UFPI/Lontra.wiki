@@ -55,8 +55,28 @@ Essa métrica vai ser utilizada para retornar uma receita específica que será 
 # 5. Padrões de Projeto
 A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento do Lontra:
 
-* **Command (Edson):** O padrão de projeto em si consiste em encapsular solicitações, como em uma api, desencapsulando a chamada do sistema que realiza a ação. Isso pode ser visto na forma que as requisições, no projeto, são feitas à API. A um único arquivo que possui todas as chamadas à API definidas como métodos, que são chamados em cada um dos componentes da aplicação, tornando o código, em geral, mais limpo e facilitando o reúso.
+1. **Command (Edson):** O padrão de projeto em si consiste em encapsular solicitações, como em uma api, desencapsulando a chamada do sistema que realiza a ação. Isso pode ser visto na forma que as requisições, no projeto, são feitas à API. Existe um único arquivo que possui todas as chamadas à API definidas como métodos, que são chamados em cada um dos componentes da aplicação, tornando o código, em geral, mais limpo e facilitando o reúso. No caso do Lontra o uso do padrão de projeto está centrado no arquivo Api.js. As requisições do aplicativo com a API são feitas intermediadas pelos métodos do arquivo Api.js:
 
-* **Proxy (José Eduardo):** Padrão de projeto implementado na criação da API que provê, por meio de endpoints, as receitas, permite fazer consultas, salvar dados de consultas do usuário. A implementação citada se encaixa nesse padrão dado que o mesmo é definido pelo encapsulamento das aplicação e criação de interfaces que expõem métodos para acessar informações e serviços.
+* Api.js:
 
-* **MVC:** Padrão focado no reuso de código e a separação da implementação em três camadas interconectadas, onde a apresentação dos dados e interação dos usuários (front-end) são separados dos métodos que interagem com o banco de dados (back-end). A implementação do referido padrão se deu tanto na API, através dos models, que lidam com no banco de dados, quanto das views, que possuem as regras de negócio usadas nas consultas aos endpoints. Além disso, a visualização dos dados fica por conta da interface mobile.
+![image](https://user-images.githubusercontent.com/42809616/69747877-ef089280-1125-11ea-8473-03c5c20b2d6e.png)
+
+2. **Proxy (José Eduardo):** Padrão de projeto implementado na criação da API que provê, por meio de endpoints, as receitas, permite fazer consultas, salvar dados de consultas do usuário. A implementação citada se encaixa nesse padrão dado que o mesmo é definido pelo encapsulamento das aplicação e criação de interfaces que expõem métodos para acessar informações e serviços. No caso do Lontra o uso do padrão de projeto está centrado no arquivo Api.js. As requisições do aplicativo com a API são feitas intermediadas pelos métodos do arquivo Api.js:
+
+* Api.js:
+
+![image](https://user-images.githubusercontent.com/42809616/69747877-ef089280-1125-11ea-8473-03c5c20b2d6e.png)
+
+3. **MVC:** Padrão focado no reuso de código e a separação da implementação em três camadas interconectadas, onde a apresentação dos dados e interação dos usuários (front-end) são separados dos métodos que interagem com o banco de dados (back-end). A implementação do referido padrão se deu tanto na API, através dos models, que lidam com o banco de dados, quanto as views, que possuem as regras de negócio usadas nas consultas aos endpoints. Além disso, a visualização dos dados fica por conta da interface mobile.
+
+* Models:
+
+![image](https://user-images.githubusercontent.com/42809616/69748457-2d528180-1127-11ea-88fa-92eeb8963cfe.png)
+
+* Serializers: 
+
+![image](https://user-images.githubusercontent.com/42809616/69748607-7dc9df00-1127-11ea-97ff-f85ced659b23.png)
+
+* Views:
+
+![image](https://user-images.githubusercontent.com/42809616/69749267-e796b880-1128-11ea-9166-3aa7d58ccba5.png)
