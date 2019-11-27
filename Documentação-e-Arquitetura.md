@@ -55,8 +55,6 @@ Essa métrica vai ser utilizada para retornar uma receita específica que será 
 # 5. Padrões de Projeto
 A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento do Lontra:
 
-* **Observer (Ian):** Esse padrão de projeto será implementado por meio da biblioteca JavaScript Redux. A mesma permite criar um state global, em oposição ao padrão da framework React/React Native, que possui states locais para cada componente isolado. Esse state global facilita a comunicação entre componentes, permitindo também que ações em um componente sejam percebidas e refletidas mais facilmente em outros.
-
 * **Command (Edson):** O padrão de projeto em si consiste em encapsular solicitações, como em uma api, desencapsulando a chamada do sistema que realiza a ação. Isso pode ser visto na forma que as requisições, no projeto, são feitas à API. A um único arquivo que possui todas as chamadas à API definidas como métodos, que são chamados em cada um dos componentes da aplicação, tornando o código, em geral, mais limpo e facilitando o reúso.
 
 * **Proxy (José Eduardo):** Padrão de projeto implementado na criação da API que provê, por meio de endpoints, as receitas, permite fazer consultas, salvar dados de consultas do usuário. A implementação citada se encaixa nesse padrão dado que o mesmo é definido pelo encapsulamento das aplicação e criação de interfaces que expõem métodos para acessar informações e serviços.
