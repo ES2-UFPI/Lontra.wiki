@@ -6,6 +6,7 @@ Aqui estão listados os principais documentos de especificação do aplicativo L
 3. [Arquitetura](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#3-arquitetura)
 4. [Métricas de Consulta Iteração](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#4-m%C3%A9tricas-de-consulta)
 5. [Padrões de Projeto](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#5-padr%C3%B5es-de-projeto)
+6. [Testes]()
 
 # 1. [Product Backlog](https://docs.google.com/spreadsheets/d/112a_dm20pnjzO6NPKDbnrvD9ys3UBAI_IC-ITAllaPY/edit?usp=sharing)
 
@@ -84,3 +85,5 @@ A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento 
 * Urls:
 
 ![image](https://user-images.githubusercontent.com/42809616/69750464-99cf7f80-112b-11ea-8341-53eddfd7b273.png)
+
+# 6. Testes
