@@ -107,3 +107,23 @@ A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento 
 5. Teste de busca por receita inexistente:
 
 ![image](https://user-images.githubusercontent.com/42809616/69984200-599b4300-1517-11ea-89e4-031fd49ab63a.png)
+
+6. Teste de verificação de endpoint:
+
+![image](https://user-images.githubusercontent.com/42809616/69984928-fca08c80-1518-11ea-9b0b-868ca5fa1cc8.png)
+
+7. Teste de cadastro de usuário:
+
+![image](https://user-images.githubusercontent.com/42809616/69984988-22c62c80-1519-11ea-8398-424b9f369a98.png)
+
+8. Teste de cadastro de categoria:
+
+![image](https://user-images.githubusercontent.com/42809616/69985028-38d3ed00-1519-11ea-8b3c-6c3045bc2215.png)
+
+9. Teste de cadastro de receita:
+
+![image](https://user-images.githubusercontent.com/42809616/69985075-54d78e80-1519-11ea-8e01-7f0d69fc8038.png)
+
+10. Teste de salvar avaliação:
+
+![image](https://user-images.githubusercontent.com/42809616/69985242-910aef00-1519-11ea-96c6-af9cfa049219.png)
