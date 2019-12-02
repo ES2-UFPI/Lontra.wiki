@@ -5,4 +5,4 @@ Essas são as últimas atualizações na documentação do LONTRA:
 
 * [Padrões de Projeto](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#5-padr%C3%B5es-de-projeto)
 * [Tutorial sobre testes](https://github.com/ES2-UFPI/Lontra/wiki/Tutoriais#testes)
-* [Testes] (https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#6-testes)
+* [Testes](https://github.com/ES2-UFPI/Lontra/wiki/Documenta%C3%A7%C3%A3o-e-Arquitetura#6-testes)
