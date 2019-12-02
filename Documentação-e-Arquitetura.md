@@ -87,3 +87,23 @@ A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento 
 ![image](https://user-images.githubusercontent.com/42809616/69750464-99cf7f80-112b-11ea-8341-53eddfd7b273.png)
 
 # 6. Testes
+* Foram realizados os seguintes testes unitários:
+1. Teste de cadastro de receita:
+
+![image](https://user-images.githubusercontent.com/42809616/69984099-12ad4d80-1517-11ea-9ee2-cf5d8ffeeadf.png)
+
+2. Teste de cadastro de receita invalida:
+
+![image](https://user-images.githubusercontent.com/42809616/69984129-28bb0e00-1517-11ea-9b5a-7f0666c7fdf2.png)
+
+3. Teste de busca por todas as receitas:
+
+![image](https://user-images.githubusercontent.com/42809616/69983741-3328d800-1516-11ea-93a5-3d5d3ddb686a.png)
+
+4. Teste de busca de receita por ingrediente:
+
+![image](https://user-images.githubusercontent.com/42809616/69984160-42f4ec00-1517-11ea-83d7-c3eed4fdb9ea.png)
+
+5. Teste de busca por receita inexistente:
+
+![image](https://user-images.githubusercontent.com/42809616/69984200-599b4300-1517-11ea-89e4-031fd49ab63a.png)
