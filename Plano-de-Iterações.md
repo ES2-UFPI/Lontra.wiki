@@ -375,6 +375,10 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tbody>
 </table>
 
+## Sprint Review
+### Link para a apresentação sobre Sprint Review:
+https://docs.google.com/presentation/d/1IneWBeDe7CYI43Txzzqjb6u7rUC7j4OsH45odXWAR-Y/edit?usp=sharing
+
 ## Pontos por Integrante
 <table>
 <thead>
