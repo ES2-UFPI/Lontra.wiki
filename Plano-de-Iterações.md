@@ -375,11 +375,7 @@ https://docs.google.com/presentation/d/1rxSZrwH1EbZp8pTSMZODX2M15xP6-e_1t5qdyb66
 </tbody>
 </table>
 
-## Sprint Review
-### Link para a apresentação sobre Sprint Review:
-https://docs.google.com/presentation/d/1IneWBeDe7CYI43Txzzqjb6u7rUC7j4OsH45odXWAR-Y/edit?usp=sharing
-
-## Pontos por Integrante
+## Avaliação do time
 <table>
 <thead>
 <tr>
@@ -406,3 +402,27 @@ https://docs.google.com/presentation/d/1IneWBeDe7CYI43Txzzqjb6u7rUC7j4OsH45odXWA
 </tr>
 </tbody>
 </table>
+
+## Sprint Review
+### Link para a apresentação sobre Sprint Review:
+https://docs.google.com/presentation/d/1IneWBeDe7CYI43Txzzqjb6u7rUC7j4OsH45odXWAR-Y/edit?usp=sharing
+
+### O que foi planejado?
+* Finalizar a mineração de receitas;
+* Adicionar os dados minerados ao banco de dados;
+* Adicionar à busca de receitas o fator de precisão da pesquisa;
+* Adicionar a funcionalidade para buscar as receitas mais bem avaliadas;
+* Adicionar a funcionalidade para buscar as receitas de acordo com o tempo de preparo;
+
+### O que foi implementado?
+* Foi finalizada a mineração de receitas;
+* Foram adicionados os dados minerados ao banco de dados;
+* Foi adicionado à busca o componente de fator de precisão da pesquisa;
+* Foi adicionada a busca pelas receitas mais bem avaliadas;
+* Foi adicionado a busca por receitas de acordo com o tempo de preparo; 
+
+## Sprint Retrospective
+### Problemas
+* Busca por ingredientes ainda não completamente otimizada;
+* Mecanismos de indução dos gostos de usuários não completamente otimizados;
+* A quantidade de receitas presentes no banco de dados totalizam 100 receitas;
