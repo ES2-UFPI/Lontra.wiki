@@ -87,6 +87,7 @@ A seguir encontram-se listados os Padrões de Projeto usados no desenvolvimento 
 ![image](https://user-images.githubusercontent.com/42809616/69750464-99cf7f80-112b-11ea-8341-53eddfd7b273.png)
 
 # 6. Testes
+* Testes do sistemas aqui: https://github.com/ES2-UFPI/Lontra/blob/master/api_lontra/lontra/tests.py
 * Foram realizados os seguintes testes unitários:
 1. Teste de cadastro de receita:
 
