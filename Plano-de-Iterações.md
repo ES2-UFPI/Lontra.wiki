@@ -390,19 +390,19 @@ https://docs.google.com/presentation/d/1IneWBeDe7CYI43Txzzqjb6u7rUC7j4OsH45odXWA
 <tbody>
 <tr>
 <td><a href="https://github.com/CunhaDaniel">@CunhaDaniel</a></td>
-<td>8</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/igbcampos">@igbcampos</a></td>
-<td>6</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/hector2506">@hector2506</a></td>
-<td>3</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/ianAraujj">@ianAraujj</a></td>
-<td>10</td>
+<td>1</td>
 </tr>
 </tbody>
 </table>
